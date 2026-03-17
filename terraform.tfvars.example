@@ -1,0 +1,12 @@
+region         = "us-east-1"
+project_name   = "my-ec2"
+instance_type  = "t2.micro"
+instance_count = 2
+
+# Optional: set to your existing AWS key pair name (created in EC2 console)
+# key_name = "my-keypair"
+
+# Optional: allow SSH only from your IP (recommended).
+# Example: ssh_allowed_cidrs = ["203.0.113.10/32"]
+# ssh_allowed_cidrs = []
+
